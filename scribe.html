@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nookorgni Scribe for Mac</title>
+  <meta name="description" content="Nookorgni Scribe dictates, records and captures text from your screen, all on your Mac. No accounts and no analytics.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nookorgni Labs">
+  <meta property="og:title" content="Nookorgni Scribe for Mac">
+  <meta property="og:description" content="Dictate, record and capture text from your screen. All on your Mac.">
+  <meta property="og:image" content="/assets/og-scribe.png">
+  <meta property="og:image:alt" content="Nookorgni Scribe app icon with the name Nookorgni Scribe">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Nookorgni Labs home">
+        <img src="/assets/nookorgni-labs-logo.png" alt="Nookorgni Labs" width="159" height="32">
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="/notch">Notch</a>
+        <a href="/scribe" aria-current="page">Scribe</a>
+        <a class="nav-extra" href="/privacy">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="product-name">
+      <div class="wrap">
+        <img class="hero-icon" src="/assets/scribe-icon.png" alt="" width="128" height="128">
+        <h1 id="product-name">Nookorgni Scribe</h1>
+        <p class="lead">Dictate, record and capture text from your screen. Everything stays on your Mac.</p>
+        <div class="actions">
+          <a class="button" id="hero-download" href="/downloads/Nookorgni_Scribe.dmg" data-file="Nookorgni_Scribe.dmg" download>Download for Mac</a>
+          <a class="button-quiet" href="#features">See what it does</a>
+        </div>
+        <p class="small">Version 1.0. Requires macOS 15 or later. Apple silicon and Intel.</p>
+
+        <figure class="stage">
+          <div class="bezel">
+            <div class="screen screen-win" role="img" aria-label="Illustration of the Nookorgni Scribe window on a Mac. The sidebar lists All Items, Voice Notes, Meetings, Lectures, Captures and Screen Text. A meeting transcript is open, with timestamps beside each line. A small dictation indicator sits at the bottom of the screen.">
+              <div class="menubar"></div>
+              <div class="win" aria-hidden="true">
+                <div class="win-bar">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <div class="find">Search or ask</div>
+                  <div class="win-actions"><b>Record</b><b>Capture</b></div>
+                </div>
+                <div class="win-body">
+                  <div class="side">
+                    <h4>Library</h4>
+                    <ul>
+                      <li data-active><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h14"/></svg>All Items</li>
+                      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4"/></svg>Voice Notes</li>
+                      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="3"/><circle cx="17" cy="10" r="2.2"/><path d="M3.5 19c.5-3 2.7-4.5 5.5-4.5s5 1.5 5.5 4.5M15 15c2.5-.3 4.5.8 5.5 3.5"/></svg>Meetings</li>
+                      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-4 9 4-9 4z"/><path d="M7 11v4c0 1.5 2.2 3 5 3s5-1.5 5-3v-4"/></svg>Lectures</li>
+                      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3"/><path d="M8 12h8"/></svg>Captures</li>
+                      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M7 9h7M7 13h4"/></svg>Screen Text</li>
+                    </ul>
+                  </div>
+                  <div class="items">
+                    <div class="item" data-active><b>Weekly planning</b><span>Meeting, 42 min</span></div>
+                    <div class="item"><b>Biology lecture 3</b><span>Lecture, 58 min</span></div>
+                    <div class="item"><b>Idea for the trip</b><span>Voice note, 1 min</span></div>
+                    <div class="item"><b>Invoice screenshot</b><span>Capture</span></div>
+                  </div>
+                  <div class="detail">
+                    <h3>Weekly planning</h3>
+                    <p class="meta">Meeting, 42 min</p>
+                    <div class="tabbar"><span data-active>Transcript</span><span>Summary</span><span>Notes</span></div>
+                    <div class="lines">
+                      <div class="line"><time>0:00</time><span>Let&rsquo;s start with the launch date.</span></div>
+                      <div class="line"><time>0:06</time><span>Friday works if the review finishes on Wednesday.</span></div>
+                      <div class="line"><time>0:14</time><span>Agreed. I will send the checklist today.</span></div>
+                      <div class="line"><time>0:21</time><span>Great, then we are set.</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="pill" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="base"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="features-title">Say it. Capture it. Find it.</h2>
+          <p>Four ways to get words onto your Mac, and one private library that keeps them all searchable.</p>
+        </div>
+
+        <ul class="features">
+          <li class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4"/></svg>
+            <h3>Dictate</h3>
+            <p>Hold a key, speak, and the words land in the app you are using. Or start hands-free.</p>
+          </li>
+          <li class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>
+            <h3>Record</h3>
+            <p>Voice notes, meetings and lectures with a live transcript, bookmarks and flagged moments.</p>
+          </li>
+          <li class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3"/><path d="M8 12h8"/></svg>
+            <h3>Capture</h3>
+            <p>Select a screen area or window, or drop in an image, and copy its text or QR codes.</p>
+          </li>
+          <li class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M7 9h7M7 13h4"/></svg>
+            <h3>Screen Text</h3>
+            <p>Watch an area of the screen and build a searchable text timeline, without saving video.</p>
+          </li>
+          <li class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+            <h3>Search by meaning</h3>
+            <p>Find things by keyword or by meaning across everything in your library.</p>
+          </li>
+          <li class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v10H10l-5 4z"/><path d="M9 9h6M9 12h4"/></svg>
+            <h3>Ask your library</h3>
+            <p>Ask about one item or all of them. Answers point to the exact item and moment.</p>
+          </li>
+          <li class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7M9 8h3"/></svg>
+            <h3>Summaries and action items</h3>
+            <p>Get a summary and a list of action items from any recording.</p>
+          </li>
+          <li class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 13h6l-1 8 8-10h-6z"/></svg>
+            <h3>Shortcuts and Siri</h3>
+            <p>Start any mode from the Shortcuts app, Siri or the Nookorgni Notch module.</p>
+          </li>
+        </ul>
+
+        <p class="settings-note">Export one item or your whole library as Markdown or JSON, lock the app with Touch ID, and delete everything in one step from Settings.</p>
+      </div>
+    </section>
+
+    <section class="section section-snow" id="shortcuts" aria-labelledby="shortcuts-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="shortcuts-title">Always one shortcut away.</h2>
+          <p>These are the defaults. You can change every one in Settings.</p>
+        </div>
+        <dl class="keys">
+          <div><dt>Dictate, hold to talk</dt><dd>Hold <kbd>Right Option</kbd></dd></div>
+          <div><dt>Dictate, hands-free</dt><dd><kbd>&#8963;</kbd><kbd>&#8997;</kbd><kbd>Space</kbd></dd></div>
+          <div><dt>Start or stop recording</dt><dd><kbd>&#8963;</kbd><kbd>&#8997;</kbd><kbd>R</kbd></dd></div>
+          <div><dt>Capture text from screen</dt><dd><kbd>&#8963;</kbd><kbd>&#8997;</kbd><kbd>4</kbd></dd></div>
+          <div><dt>Start or stop Screen Text</dt><dd><kbd>&#8963;</kbd><kbd>&#8997;</kbd><kbd>S</kbd></dd></div>
+          <div><dt>Flag this moment</dt><dd><kbd>&#8963;</kbd><kbd>&#8997;</kbd><kbd>F</kbd></dd></div>
+          <div><dt>Open the library</dt><dd><kbd>&#8963;</kbd><kbd>&#8997;</kbd><kbd>L</kbd></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="privacy-title">Your voice stays yours.</h2>
+          <p>Nookorgni Scribe uses Apple&rsquo;s built-in speech and language models on this Mac. No accounts, no analytics and no cloud.</p>
+        </div>
+
+        <ul class="privacy-points">
+          <li>
+            <h3>On-device</h3>
+            <p>Transcription, text recognition, search and answers all run on your Mac.</p>
+          </li>
+          <li>
+            <h3>Encrypted media</h3>
+            <p>Recordings and screenshots are encrypted, with keys kept in your Keychain.</p>
+          </li>
+          <li>
+            <h3>Always visible</h3>
+            <p>The microphone and screen are used only while a mode is active, and the menu bar shows it.</p>
+          </li>
+        </ul>
+
+        <p class="more-link"><a href="/privacy#scribe">Read the privacy details</a></p>
+      </div>
+    </section>
+
+    <section class="section section-snow" id="permissions" aria-labelledby="permissions-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="permissions-title">What it asks for, and why.</h2>
+          <p>macOS asks for each permission only when you first use the feature that needs it.</p>
+        </div>
+        <table class="perm">
+          <thead><tr><th scope="col">Feature</th><th scope="col">Permission</th></tr></thead>
+          <tbody>
+            <tr><td>Dictation, voice notes, meetings, lectures</td><td>Microphone and Speech Recognition</td></tr>
+            <tr><td>Typing into other apps</td><td>Accessibility</td></tr>
+            <tr><td>Capture and Screen Text</td><td>Screen Recording</td></tr>
+            <tr><td>Global shortcuts</td><td>Input Monitoring</td></tr>
+            <tr><td>Completion notifications</td><td>Notifications</td></tr>
+            <tr><td>App lock</td><td>Touch ID (optional)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="download" aria-labelledby="download-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="download-title">Download Nookorgni Scribe</h2>
+          <p>Free for Mac. No account needed.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-id">
+              <img src="/assets/scribe-icon.png" alt="" width="64" height="64">
+              <div>
+                <h3>Nookorgni Scribe</h3>
+                <p>Version 1.0</p>
+              </div>
+            </div>
+            <a class="button" id="download-button" href="/downloads/Nookorgni_Scribe.dmg" data-file="Nookorgni_Scribe.dmg" download>Download for Mac</a>
+          </div>
+
+          <dl class="specs">
+            <dt>Requires</dt>
+            <dd>macOS 15 or later</dd>
+            <dt>Chip</dt>
+            <dd>Apple silicon and Intel</dd>
+            <dt>AI features</dt>
+            <dd>macOS 26 on Apple silicon with Apple Intelligence turned on</dd>
+            <dt>File size</dt>
+            <dd>3.2 MB</dd>
+            <dt>SHA-256</dt>
+            <dd>
+              <div class="hash-row">
+                <span class="hash" id="checksum">9de1f4a7f9006d84d64fb0b314f1678515a7e3b651df9fd33e62bfea7f1c4499</span>
+                <button class="button button-small" id="copy-checksum" type="button" hidden>Copy</button>
+              </div>
+            </dd>
+          </dl>
+        </div>
+
+        <p class="status" id="download-status" role="status" aria-live="polite"></p>
+
+        <div class="steps">
+          <h3>Install</h3>
+          <ol>
+            <li>Open the downloaded file, <code>Nookorgni_Scribe.dmg</code>.</li>
+            <li>Drag Nookorgni Scribe into your Applications folder.</li>
+            <li>Open it from Applications and follow the short setup. The first time you use each feature, macOS asks for the permission it needs.</li>
+          </ol>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>Which Macs does it support?</summary>
+            <div class="answer"><p>Apple silicon Macs with macOS 15 or later, and Intel Macs that support macOS 15 through 25. Summaries, action items and Ask your library need macOS 26 on Apple silicon with Apple Intelligence turned on. Without it, Scribe uses simpler summaries and standard search.</p></div>
+          </details>
+          <details>
+            <summary>Why does macOS show a warning the first time?</summary>
+            <div class="answer">
+              <p>macOS may ask you to confirm because the app is not signed with an Apple Developer ID yet.</p>
+              <p>On macOS 15 or later: try to open the app once, then go to System Settings, then Privacy &amp; Security. Scroll down to the message about Nookorgni Scribe, choose Open Anyway, and enter your password if asked.</p>
+              <p>You can also run this in Terminal: <code>xattr -dr com.apple.quarantine "/Applications/Nookorgni Scribe.app"</code></p>
+            </div>
+          </details>
+          <details>
+            <summary>How do I check the download?</summary>
+            <div class="answer">
+              <p>Open Terminal and run <code>shasum -a 256 ~/Downloads/Nookorgni_Scribe.dmg</code>. The result should match the SHA-256 value above.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Does it need an internet connection?</summary>
+            <div class="answer">
+              <p>Scribe does not use the network to transcribe, read text, search or answer questions. The first time you use a language, macOS may need to download Apple&rsquo;s speech files for it. After that, Scribe works offline.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Where is my data stored?</summary>
+            <div class="answer">
+              <p>On your Mac, in <code>~/Library/Application Support/NookorgniScribe/</code>. In Settings, then Privacy, you can show this folder, empty the trash or delete everything.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Does it label who is speaking?</summary>
+            <div class="answer"><p>Not yet. In version 1.0, a recording uses a single speaker label, even in a meeting with several people.</p></div>
+          </details>
+          <details>
+            <summary>Is it legal to record meetings and lectures?</summary>
+            <div class="answer"><p>Rules about recording people differ by country, state and organization. Tell people when you record them, and follow the rules that apply to you.</p></div>
+          </details>
+          <details>
+            <summary>How do I uninstall it?</summary>
+            <div class="answer"><p>If you want your data gone too, choose Delete Everything in Settings, then Privacy. Quit the app, then drag Nookorgni Scribe from Applications to the Trash.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-snow labs" aria-labelledby="labs-title">
+      <div class="wrap">
+        <img src="/assets/nookorgni-labs-logo.png" alt="Nookorgni Labs" width="238" height="48">
+        <h2 id="labs-title" class="visually-hidden">About Nookorgni Labs</h2>
+        <p>Nookorgni Labs builds private, on-device apps for the Mac. Also from us: <a href="/notch">Nookorgni Notch</a>, for music, timers and system stats in your MacBook&rsquo;s notch.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Nookorgni Labs. All rights reserved.</p>
+      <nav aria-label="Footer">
+        <a href="/notch">Nookorgni Notch</a>
+        <a href="/scribe">Nookorgni Scribe</a>
+        <a href="/privacy">Privacy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>

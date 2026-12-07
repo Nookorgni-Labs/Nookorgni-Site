@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy | Nookorgni Labs</title>
+  <meta name="description" content="What Nookorgni Notch and Nookorgni Scribe store on your Mac, what they never do, and how this website handles your visit.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nookorgni Labs">
+  <meta property="og:title" content="Privacy | Nookorgni Labs">
+  <meta property="og:description" content="What our apps store on your Mac, what they never do, and how this website handles your visit.">
+  <meta property="og:image" content="/assets/og-home.png">
+  <meta property="og:image:alt" content="Nookorgni Labs logo">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Nookorgni Labs home">
+        <img src="/assets/nookorgni-labs-logo.png" alt="Nookorgni Labs" width="159" height="32">
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="/notch">Notch</a>
+        <a href="/scribe">Scribe</a>
+        <a class="nav-extra" href="/privacy" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="doc">
+    <div class="wrap">
+      <h1>Privacy</h1>
+      <p class="updated small">Applies to Nookorgni Notch 1.3.3, Nookorgni Scribe 1.0 and this website.</p>
+
+      <h2>Our approach</h2>
+      <p>Our apps are built to work on your Mac. They have no accounts and no analytics, and they do not send your content to us or to anyone else.</p>
+
+      <h2 id="notch">Nookorgni Notch</h2>
+      <p>Nookorgni Notch has no accounts, no telemetry and no network access.</p>
+      <ul>
+        <li><strong>Notes</strong> stay on this Mac.</li>
+        <li><strong>Clipboard history</strong> is kept in memory only and is cleared when you quit the app. Nothing is sent anywhere.</li>
+        <li><strong>File shelf</strong> lists the files you add until you remove them from the shelf.</li>
+        <li><strong>System stats</strong> such as CPU, memory, network activity and battery are read locally to draw the display.</li>
+        <li><strong>Now Playing</strong> information is read on your Mac through a small helper script included in the app bundle.</li>
+        <li><strong>Settings</strong>, such as hover or click to open and the default countdown, are saved on your Mac.</li>
+        <li><strong>Launch at Login</strong> adds a login item for your user account so the app can start with your Mac. Turn the setting off to remove it.</li>
+      </ul>
+
+      <h2 id="scribe">Nookorgni Scribe</h2>
+      <p>Nookorgni Scribe uses Apple&rsquo;s speech, text recognition, language and search frameworks on your Mac. It has no accounts and no analytics.</p>
+
+      <h3>What it uses and when</h3>
+      <ul>
+        <li>The <strong>microphone</strong>, <strong>screen content</strong> and <strong>typing into other apps</strong> are used only while you are in an active mode, such as dictating, recording or capturing. The menu bar and on-screen controls always show when one is running.</li>
+        <li><strong>Capture</strong> and <strong>Screen Text</strong> read only the area you select.</li>
+        <li><strong>Transcription, text recognition, search and answers</strong> are done on your Mac. The app does not use the network for them.</li>
+        <li>The first time you use a language, macOS may need to download Apple&rsquo;s speech files for it. This is handled by macOS. No audio or text is sent.</li>
+      </ul>
+
+      <h3>What it stores</h3>
+      <ul>
+        <li>Your library is stored in <code>~/Library/Application Support/NookorgniScribe/</code>.</li>
+        <li><strong>Recordings and screenshots</strong> are encrypted, with keys held in your login Keychain. Temporary decrypted playback files are deleted when you quit the app and again at the next launch.</li>
+        <li>The <strong>library database</strong>, which holds transcript text, is protected by file permissions and the optional Touch ID lock. It is not separately encrypted, so turn on FileVault to protect your whole disk.</li>
+        <li>In Settings, then Privacy, you can show the data folder, empty the trash or delete everything.</li>
+      </ul>
+
+      <h3>Permissions</h3>
+      <ul>
+        <li><strong>Microphone and Speech Recognition</strong> for dictation, voice notes, meetings and lectures.</li>
+        <li><strong>Accessibility</strong> to type text into other apps.</li>
+        <li><strong>Screen Recording</strong> for Capture and Screen Text.</li>
+        <li><strong>Input Monitoring</strong> for global shortcuts.</li>
+        <li><strong>Notifications</strong> for completion alerts, if you allow them.</li>
+        <li><strong>Touch ID</strong> for the optional app lock.</li>
+      </ul>
+
+      <h3>Recording other people</h3>
+      <p>Rules about recording people differ by country, state and organization. Tell people when you record them, and follow the rules that apply to you.</p>
+
+      <h2>This website</h2>
+      <p>This website does not use cookies or analytics scripts. Our hosting provider may keep standard server logs, such as the time of a request and the page requested, to keep the site running and secure.</p>
+      <p>Downloading an app does not require any information from you.</p>
+
+      <h2>Changes</h2>
+      <p>If an app or this page changes in a way that affects your privacy, we will update this page and the versions listed above.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Nookorgni Labs. All rights reserved.</p>
+      <nav aria-label="Footer">
+        <a href="/notch">Nookorgni Notch</a>
+        <a href="/scribe">Nookorgni Scribe</a>
+        <a href="/privacy">Privacy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>

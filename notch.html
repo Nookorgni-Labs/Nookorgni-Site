@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nookorgni Notch for Mac</title>
+  <meta name="description" content="Nookorgni Notch puts now playing, timers, notes, clipboard history and system stats in your MacBook's notch. Free, open source and private.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nookorgni Labs">
+  <meta property="og:title" content="Nookorgni Notch for Mac">
+  <meta property="og:description" content="Now playing, timers, notes, clipboard history and system stats in your MacBook's notch. Free, open source and private.">
+  <meta property="og:image" content="/assets/og-notch.png">
+  <meta property="og:image:alt" content="Nookorgni Notch app icon with the name Nookorgni Notch">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Nookorgni Labs home">
+        <img src="/assets/nookorgni-labs-logo.png" alt="Nookorgni Labs" width="159" height="32">
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="/notch" aria-current="page">Notch</a>
+        <a href="/scribe">Scribe</a>
+        <a class="nav-extra" href="/privacy">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="product-name">
+      <div class="wrap">
+        <img class="hero-icon" src="/assets/app-icon.png" alt="" width="128" height="128">
+        <h1 id="product-name">Nookorgni Notch</h1>
+        <p class="lead">Music, timers, notes and system stats, right in your MacBook&rsquo;s notch.</p>
+        <div class="actions">
+          <a class="button" id="hero-download" href="/downloads/Nookorgni_Notch.dmg" data-file="Nookorgni_Notch.dmg" download>Download for Mac</a>
+          <a class="button-quiet" href="#features">See what it does</a>
+        </div>
+        <p class="small">Version 1.3.3. Requires macOS 14 or later and a MacBook with a notch: MacBook Pro 14-inch and 16-inch (2021 and later) or MacBook Air 13-inch and 15-inch (M2 and later).</p>
+
+        <figure class="stage">
+          <div class="bezel">
+            <div class="screen" role="img" aria-label="Illustration of a MacBook display. The notch expands into a panel showing the current track, playback controls and tabs for timers, notes, clipboard, files and system stats.">
+              <div class="menubar"></div>
+              <div class="notch">
+                <div class="notch-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+                <div class="panel" aria-hidden="true">
+                  <div class="now">
+                    <div class="art"></div>
+                    <div class="now-info">
+                      <div class="now-title">Blue Hour</div>
+                      <div class="now-artist">The Lantern Club</div>
+                      <div class="progress"></div>
+                    </div>
+                    <div class="controls">
+                      <svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg>
+                      <svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+                      <svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg>
+                    </div>
+                  </div>
+                  <div class="tabs">
+                    <span class="tab" data-active><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="7" cy="18" r="2.5"/><circle cx="17" cy="16" r="2.5"/></svg></span>
+                    <span class="tab"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2M9.5 3h5"/></svg></span>
+                    <span class="tab"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg></span>
+                    <span class="tab"><svg viewBox="0 0 24 24"><rect x="6" y="5" width="12" height="16" rx="2"/><path d="M9 5V4h6v1M9 11h6M9 15h6"/></svg></span>
+                    <span class="tab"><svg viewBox="0 0 24 24"><path d="M3 14l3-8h12l3 8v5H3z"/><path d="M3 14h5l1 2h6l1-2h5"/></svg></span>
+                    <span class="tab"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="base"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="features-title">One pill. Eight tools.</h2>
+          <p>Nookorgni Notch lives at the top of your screen and opens into the things you reach for most.</p>
+        </div>
+
+        <ul class="features">
+          <li class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="7" cy="18" r="2.5"/><circle cx="17" cy="16" r="2.5"/></svg>
+            <h3>Now Playing</h3>
+            <p>See the current track and artwork, and control playback without switching apps.</p>
+          </li>
+          <li class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2M9.5 3h5"/></svg>
+            <h3>Timers</h3>
+            <p>Countdowns and a stopwatch, with an optional sound when time is up.</p>
+          </li>
+          <li class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>
+            <h3>Focus sessions</h3>
+            <p>Start work and break cycles from the notch and stay on task.</p>
+          </li>
+          <li class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg>
+            <h3>Notes</h3>
+            <p>Jot something down fast. Notes stay on this Mac.</p>
+          </li>
+          <li class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="12" height="16" rx="2"/><path d="M9 5V4h6v1M9 11h6M9 15h6"/></svg>
+            <h3>Clipboard history</h3>
+            <p>Find recent copies again. History is kept in memory and cleared when you quit.</p>
+          </li>
+          <li class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14l3-8h12l3 8v5H3z"/><path d="M3 14h5l1 2h6l1-2h5"/></svg>
+            <h3>File shelf</h3>
+            <p>Put files on a temporary shelf while you move between apps, then remove them.</p>
+          </li>
+          <li class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg>
+            <h3>System stats</h3>
+            <p>CPU, memory, network and battery at a glance.</p>
+          </li>
+          <li class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
+            <h3>Volume and brightness</h3>
+            <p>Changes to volume and brightness show up in the notch.</p>
+          </li>
+        </ul>
+
+        <p class="settings-note">In Settings you can choose whether the notch opens on hover or on click, set a default countdown and start the app when you log in.</p>
+      </div>
+    </section>
+
+    <section class="section section-snow" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="privacy-title">Nothing leaves your Mac.</h2>
+          <p>Nookorgni Notch is free and open source. It works entirely on your computer.</p>
+        </div>
+
+        <ul class="privacy-points">
+          <li>
+            <h3>No accounts</h3>
+            <p>Open it and use it. There is nothing to sign up for.</p>
+          </li>
+          <li>
+            <h3>No telemetry</h3>
+            <p>The app does not collect analytics or report how you use it.</p>
+          </li>
+          <li>
+            <h3>No network access</h3>
+            <p>It never connects to the internet, so your notes and clipboard stay put.</p>
+          </li>
+        </ul>
+
+        <p class="more-link"><a href="/privacy#notch">Read the privacy details</a></p>
+      </div>
+    </section>
+
+    <section class="section" id="download" aria-labelledby="download-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="download-title">Download Nookorgni Notch</h2>
+          <p>Free for Mac. No account needed.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-id">
+              <img src="/assets/app-icon.png" alt="" width="64" height="64">
+              <div>
+                <h3>Nookorgni Notch</h3>
+                <p>Version 1.3.3</p>
+              </div>
+            </div>
+            <a class="button" id="download-button" href="/downloads/Nookorgni_Notch.dmg" data-file="Nookorgni_Notch.dmg" download>Download for Mac</a>
+          </div>
+
+          <dl class="specs">
+            <dt>Requires</dt>
+            <dd>macOS 14 or later</dd>
+            <dt>Works on</dt>
+            <dd>MacBook Pro 14-inch and 16-inch (2021 and later), MacBook Air 13-inch and 15-inch (M2 and later)</dd>
+            <dt>Chip</dt>
+            <dd>Apple silicon</dd>
+            <dt>File size</dt>
+            <dd>2.4 MB</dd>
+            <dt>SHA-256</dt>
+            <dd>
+              <div class="hash-row">
+                <span class="hash" id="checksum">4b51e7996cd7c56812f58542aa8a242dc385dc336c6d3ed53e976969ff7c4e0d</span>
+                <button class="button button-small" id="copy-checksum" type="button" hidden>Copy</button>
+              </div>
+            </dd>
+          </dl>
+        </div>
+
+        <p class="status" id="download-status" role="status" aria-live="polite"></p>
+
+        <div class="steps">
+          <h3>Install</h3>
+          <ol>
+            <li>Open the downloaded file, <code>Nookorgni_Notch.dmg</code>.</li>
+            <li>Drag Nookorgni Notch into your Applications folder. Do this before turning on Launch at Login.</li>
+            <li>Open it from Applications. It has no Dock icon and runs from the notch.</li>
+          </ol>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>Which Macs does it support?</summary>
+            <div class="answer"><p>Nookorgni Notch is built around the camera notch, so it runs on MacBook Pro (2021 and later) and MacBook Air (M2 and later) with macOS 14 or later. On a Mac without a notch, the app tells you so.</p></div>
+          </details>
+          <details>
+            <summary>Why does macOS show a warning the first time?</summary>
+            <div class="answer">
+              <p>macOS may ask you to confirm because the app is not signed with an Apple Developer ID yet.</p>
+              <p>On macOS 15 or later: try to open the app once, then go to System Settings, then Privacy &amp; Security. Scroll down to the message about Nookorgni Notch, choose Open Anyway, and enter your password if asked.</p>
+              <p>On macOS 14: Control-click the app, choose Open, then choose Open again.</p>
+              <p>To check that your download is the same file we published, compare its checksum with the one above.</p>
+            </div>
+          </details>
+          <details>
+            <summary>How do I check the download?</summary>
+            <div class="answer">
+              <p>Open Terminal and run <code>shasum -a 256 ~/Downloads/Nookorgni_Notch.dmg</code>. The result should match the SHA-256 value above.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Is it free?</summary>
+            <div class="answer"><p>Yes. Nookorgni Notch is free and open source.</p></div>
+          </details>
+          <details>
+            <summary>Does it need an internet connection?</summary>
+            <div class="answer"><p>No. The app has no network access and works the same offline.</p></div>
+          </details>
+          <details>
+            <summary>Why does Now Playing use a helper script?</summary>
+            <div class="answer"><p>To read what is playing, the app uses a small script that ships inside the app bundle. It runs on your Mac and does not connect to the internet.</p></div>
+          </details>
+          <details>
+            <summary>How do I uninstall it?</summary>
+            <div class="answer"><p>Turn off Launch at Login in Settings, quit the app, then drag Nookorgni Notch from Applications to the Trash.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-snow labs" aria-labelledby="labs-title">
+      <div class="wrap">
+        <img src="/assets/nookorgni-labs-logo.png" alt="Nookorgni Labs" width="238" height="48">
+        <h2 id="labs-title" class="visually-hidden">About Nookorgni Labs</h2>
+        <p>Nookorgni Labs builds private, on-device apps for the Mac. Also from us: <a href="/scribe">Nookorgni Scribe</a>, for dictation, recording and capturing text from your screen.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Nookorgni Labs. All rights reserved.</p>
+      <nav aria-label="Footer">
+        <a href="/notch">Nookorgni Notch</a>
+        <a href="/scribe">Nookorgni Scribe</a>
+        <a href="/privacy">Privacy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
